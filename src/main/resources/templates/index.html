@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" th:src="@{/photo/icon.png}" type="image/png">
+    <meta name="keywords" content="
+ритуальные услуги Любань,
+похороны в Любани,
+захоронения Минская область,
+кладбище Любанского района,
+памятники из гранита Любань,
+изготовление памятников под ключ,
+гробы в Минской области,
+ритуальные товары Любань,
+кремация Минская обл,
+благоустройство могил Любань,
+катафалк Любанский район,
+перевозка усопших Минская обл,
+венки траурные Любань,
+поминки организация,
+гражданская панихида,
+отпевание в Любани,
+урны для праха,
+надгробия на заказ,
+копка могил,
+ритуальное бюро Любань,
+похоронный агент,
+траурная атрибутика,
+уход за могилами,
+похороны под ключ Минская область
+">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ритуальная служба «Вечность» г. Любань - Ритуальные услуги</title>
+    <meta name="description"
+          content="Ритуальная служба «Вечность» г. Любань оказывает полный спектр ритуальных услуг. Мы окажем поддержку и возьмем на себя все заботы в трудный момент."/>
+    <meta name="author" content="Вечность"/>
+    <link rel="stylesheet" th:href="@{/style/styles.css}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Raleway:wght@300;400;500&display=swap"
+          rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header-inner">
+            <a href="/" class="logo">ВЕЧНОСТЬ</a>
+
+            <nav class="nav-desktop">
+                <a href="/" class="nav-link active">Главная</a>
+                <a href="services" class="nav-link">Услуги</a>
+                <a href="about" class="nav-link">О нас</a>
+                <a href="contact" class="nav-link">Контакты</a>
+            </nav>
+
+            <button class="mobile-menu-button" aria-label="Меню">
+                <span class="menu-icon">☰</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="mobile-menu">
+        <div class="container">
+            <a href="/" class="nav-link active">Главная</a>
+            <a href="services" class="nav-link">Услуги</a>
+            <a href="about" class="nav-link">О нас</a>
+            <a href="contact" class="nav-link">Контакты</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1 class="hero-title">Ритуальные услуги с заботой и достоинством</h1>
+            <p class="hero-subtitle">Компания «Вечность» оказывает полный спектр ритуальных услуг в г.Любань. Мы окажем поддержку и
+                возьмем на себя все заботы в трудный момент.</p>
+            <div class="hero-buttons">
+                <a href="services" class="button-primary">Наши услуги</a>
+                <a href="tel:+375296767357" class="button-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 16.92V19.92C22 20.4704 21.7893 20.9996 21.4142 21.3747C21.0391 21.7498 20.5099 21.9605 19.96 21.96C16.4 21.96 13.03 20.4305 10.36 17.96C7.69003 15.4895 6.00003 12.32 6.00003 8.96C5.99556 8.41059 6.20603 7.88161 6.58115 7.50648C6.95627 7.13136 7.48525 6.92089 8.03467 6.92535H11.0347C11.3247 6.92579 11.6054 7.02475 11.83 7.20678C12.0546 7.38881 12.2083 7.64175 12.2647 7.92535C12.3647 8.51235 12.5347 9.08735 12.7747 9.63535C12.8747 9.84535 12.9247 10.0806 12.9047 10.3153C12.8847 10.55 12.7935 10.7724 12.6447 10.9553L11.2447 12.6353C11.2447 12.6353 11.9247 14.7553 13.7147 16.2853C15.5047 17.8153 17.0047 18.2853 17.0047 18.2853L18.8147 16.5053C18.9976 16.3553 19.2196 16.2633 19.4542 16.2426C19.6888 16.2219 19.9242 16.2719 20.1347 16.3753C20.6827 16.6153 21.2577 16.7853 21.8447 16.8853C22.1287 16.9413 22.3821 17.095 22.5644 17.3198C22.7467 17.5446 22.8458 17.8257 22.8447 18.1153L22 16.92Z"
+                              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    +375 (29) 676-73-57
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="services-grid">
+        <div class="service-card">
+            <div class="service-card-image">
+                <img th:src="@{/photo/funeral-organization.jpg}"
+                     alt="Организация похорон" loading="lazy">
+            </div>
+            <div class="service-card-content">
+                <h3 class="service-card-title">Организация похорон</h3>
+                <p class="service-card-description">
+                    Полный комплекс услуг по организации похорон, включая подготовку документов, организацию
+                    церемонии прощания и захоронения.
+                </p>
+                <a href="services/funeral-organization" class="service-card-link">
+                    <span>Подробнее</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                        <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="service-card-image">
+                <img th:src="@{/photo/car.jpg}"
+                     alt="Транспортные услуги" loading="lazy">
+            </div>
+            <div class="service-card-content">
+                <h3 class="service-card-title">Транспортные услуги</h3>
+                <p class="service-card-description">
+                    Широкий спектр транспортных услуг: катафальные автобусы, автомобили для перевозки усопших,
+                    организация траурных кортежей и другие услуги для обеспечения достойного проведения похорон.
+                </p>
+                <a href="services/transportation" class="service-card-link">
+                    <span>Подробнее</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                        <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="service-card">
+            <div class="service-card-image">
+                <img th:src="@{/photo/grave-improvement.jpg}"
+                     alt="Благоустройство мест захоронения" loading="lazy">
+            </div>
+            <div class="service-card-content">
+                <h3 class="service-card-title">Благоустройство мест захоронения</h3>
+                <p class="service-card-description">
+                    Широкий выбор услуг по благоустройству мест захоронения:
+                    установка памятников, оград, столов и скамеек, укладка плитки, посадка растений и другие работы для создания ухоженного и достойного места памяти.
+                </p>
+                <a href="services/grave-improvement" class="service-card-link">
+                    <span>Подробнее</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                         xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                              stroke-linejoin="round"/>
+                        <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mt-8">
+        <a href="services" class="link-with-arrow">
+            <span>Все услуги</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round"/>
+                <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                      stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- About Preview Section -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">О компании «Вечность»</h2>
+                    <p class="about-text">
+                        Ритуальная служба «Вечность» работает на рынке ритуальных услуг более 10 лет. За это время мы
+                        помогли сотням семей организовать достойные проводы своих близких.
+                    </p>
+                    <p class="about-text">
+                        Наша команда профессионалов сделает все возможное, чтобы в это непростое время вы могли
+                        сосредоточиться на своих чувствах и воспоминаниях, доверив организационные вопросы нам.
+                    </p>
+                    <a href="about" class="link-with-arrow">
+                        <span>Подробнее о компании</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M12 5L19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="about-image">
+                    <img th:src="@{/photo/about.jpg}"
+                         alt="Наша команда" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title">Круглосуточная поддержка</h2>
+            <p class="cta-text">
+                Мы понимаем, что горе может прийти в любое время. Наша служба работает круглосуточно, и мы всегда готовы
+                оказать необходимую поддержку и помощь.
+            </p>
+            <a href="tel:+375296767357" class="cta-button">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M22 16.92V19.92C22 20.4704 21.7893 20.9996 21.4142 21.3747C21.0391 21.7498 20.5099 21.9605 19.96 21.96C16.4 21.96 13.03 20.4305 10.36 17.96C7.69003 15.4895 6.00003 12.32 6.00003 8.96C5.99556 8.41059 6.20603 7.88161 6.58115 7.50648C6.95627 7.13136 7.48525 6.92089 8.03467 6.92535H11.0347C11.3247 6.92579 11.6054 7.02475 11.83 7.20678C12.0546 7.38881 12.2083 7.64175 12.2647 7.92535C12.3647 8.51235 12.5347 9.08735 12.7747 9.63535C12.8747 9.84535 12.9247 10.0806 12.9047 10.3153C12.8847 10.55 12.7935 10.7724 12.6447 10.9553L11.2447 12.6353C11.2447 12.6353 11.9247 14.7553 13.7147 16.2853C15.5047 17.8153 17.0047 18.2853 17.0047 18.2853L18.8147 16.5053C18.9976 16.3553 19.2196 16.2633 19.4542 16.2426C19.6888 16.2219 19.9242 16.2719 20.1347 16.3753C20.6827 16.6153 21.2577 16.7853 21.8447 16.8853C22.1287 16.9413 22.3821 17.095 22.5644 17.3198C22.7467 17.5446 22.8458 17.8257 22.8447 18.1153L22 16.92Z"
+                          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                +375 (29) 676-73-57
+            </a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3 class="footer-title">ВЕЧНОСТЬ</h3>
+                <p class="footer-text">
+                    Мы оказываем полный спектр ритуальных услуг с заботой и вниманием в трудный момент.
+                </p>
+                <div class="footer-social">
+                    <a href="tel:+375296767357" class="footer-social-link" aria-label="Позвонить">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 16.92V19.92C22 20.4704 21.7893 20.9996 21.4142 21.3747C21.0391 21.7498 20.5099 21.9605 19.96 21.96C16.4 21.96 13.03 20.4305 10.36 17.96C7.69003 15.4895 6.00003 12.32 6.00003 8.96C5.99556 8.41059 6.20603 7.88161 6.58115 7.50648C6.95627 7.13136 7.48525 6.92089 8.03467 6.92535H11.0347C11.3247 6.92579 11.6054 7.02475 11.83 7.20678C12.0546 7.38881 12.2083 7.64175 12.2647 7.92535C12.3647 8.51235 12.5347 9.08735 12.7747 9.63535C12.8747 9.84535 12.9247 10.0806 12.9047 10.3153C12.8847 10.55 12.7935 10.7724 12.6447 10.9553L11.2447 12.6353C11.2447 12.6353 11.9247 14.7553 13.7147 16.2853C15.5047 17.8153 17.0047 18.2853 17.0047 18.2853L18.8147 16.5053C18.9976 16.3553 19.2196 16.2633 19.4542 16.2426C19.6888 16.2219 19.9242 16.2719 20.1347 16.3753C20.6827 16.6153 21.2577 16.7853 21.8447 16.8853C22.1287 16.9413 22.3821 17.095 22.5644 17.3198C22.7467 17.5446 22.8458 17.8257 22.8447 18.1153L22 16.92Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="mailto:ritualluban@gmail.com" class="footer-social-link" aria-label="Написать">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="https://maps.app.goo.gl/4ewsNDtCB5dZS7aX6" target="_blank" rel="noopener noreferrer"
+                       class="footer-social-link" aria-label="Посмотреть на карте">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-title">Услуги</h3>
+                <ul class="footer-links">
+                    <li><a href="/services/funeral-organization" class="footer-link">Организация похорон</a></li>
+                    <li><a href="/not-found" class="footer-link">Ритуальные принадлежности</a></li>
+                    <li><a href="/services/transportation" class="footer-link">Транспортные услуги</a></li>
+                    <li><a href="/not-found" class="footer-link">Изготовление памятников</a></li>
+                    <li><a href="/services/grave-improvement" class="footer-link">Благоустройство мест захоронения</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3 class="footer-title">Контакты</h3>
+                <div class="footer-contacts">
+                    <div class="footer-contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                        <p class="footer-contact-text">г. Любань, ул. Боровика, 13Б</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 16.92V19.92C22 20.4704 21.7893 20.9996 21.4142 21.3747C21.0391 21.7498 20.5099 21.9605 19.96 21.96C16.4 21.96 13.03 20.4305 10.36 17.96C7.69003 15.4895 6.00003 12.32 6.00003 8.96C5.99556 8.41059 6.20603 7.88161 6.58115 7.50648C6.95627 7.13136 7.48525 6.92089 8.03467 6.92535H11.0347C11.3247 6.92579 11.6054 7.02475 11.83 7.20678C12.0546 7.38881 12.2083 7.64175 12.2647 7.92535C12.3647 8.51235 12.5347 9.08735 12.7747 9.63535C12.8747 9.84535 12.9247 10.0806 12.9047 10.3153C12.8847 10.55 12.7935 10.7724 12.6447 10.9553L11.2447 12.6353C11.2447 12.6353 11.9247 14.7553 13.7147 16.2853C15.5047 17.8153 17.0047 18.2853 17.0047 18.2853L18.8147 16.5053C18.9976 16.3553 19.2196 16.2633 19.4542 16.2426C19.6888 16.2219 19.9242 16.2719 20.1347 16.3753C20.6827 16.6153 21.2577 16.7853 21.8447 16.8853C22.1287 16.9413 22.3821 17.095 22.5644 17.3198C22.7467 17.5446 22.8458 17.8257 22.8447 18.1153L22 16.92Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                        <a href="tel:+375296767357" class="footer-contact-text">+375 (29) 676-73-57</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
+                        <a href="tel:+375293055023" class="footer-contact-text">+375 (29) 305-50-23</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z"
+                                  stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                        <a href="mailto:ritualluban@gmail.com" class="footer-contact-text">ritualluban@gmail.com</a>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                        <p class="footer-contact-text">Работаем круглосуточно, без выходных</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="copyright">
+                ©
+                <script>document.write(new Date().getFullYear())</script>
+                Ритуальная служба «Вечность» | Все права защищены
+            </p>
+            <div class="footer-bottom-links">
+                <a href="about" class="footer-bottom-link">О нас</a>
+                <a href="contact" class="footer-bottom-link">Контакты</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuButton = document.querySelector('.mobile-menu-button');
+    const mobileMenu = document.querySelector('.mobile-menu');
+
+    menuButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('active');
+        menuButton.querySelector('.menu-icon').textContent =
+            mobileMenu.classList.contains('active') ? '✕' : '☰';
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!menuButton.contains(event.target) && !mobileMenu.contains(event.target) && mobileMenu.classList.contains('active')) {
+            mobileMenu.classList.remove('active');
+            menuButton.querySelector('.menu-icon').textContent = '☰';
+        }
+    });
+</script>
+</body>
+</html>

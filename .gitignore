@@ -1,0 +1,12 @@
+application.properties
+
+/target/
+/build/
+*.jar
+*.war
+*.ear
+
+*.log
+
+.idea/
+*.iml
